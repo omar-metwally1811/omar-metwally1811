@@ -19,17 +19,41 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 
 ## Featured projects
 
-| Project | What it does | Tech |
-|---|---|---|
-| 🎬 [**MoodFlix — Emotion-Aware Recommender**](https://github.com/omar-metwally1811/MoodFlix) | Understands how a user feels from free text and recommends matching movies and songs, with explanations | RoBERTa · BiLSTM · RAG · FAISS · LoRA · Qwen2.5 · Gradio |
-| 📊 [**DataPilot**](https://github.com/omar-metwally1811/DataPilot-Project) | Team project: upload a CSV and get an automatic data-quality check, AI explanations, chart suggestions and an exportable report ([live app](https://data-pilot-project.vercel.app/)) | Next.js · TypeScript · Gemini |
-| 🦷 [**Dental Vision AI**](https://github.com/omar-metwally1811/dental-vision-ai) | Analyses dental X-rays and detects caries, bone loss, periodontal disease and 12+ other pathologies | YOLOv11 · FastAPI · Streamlit · PostgreSQL · Docker |
-| 🏢 [**AI Meeting Room Analyzer**](https://github.com/omar-metwally1811/AI-Meeting-Room-Analyzer) | Scores a meeting room's comfort, accessibility, AV quality and ergonomics from photos, with PDF reports | YOLOv8 · OpenCV · Claude Vision |
-| 🎗️ [**Breast Cancer Classification**](https://github.com/omar-metwally1811/breast-cancer-classification) | End-to-end ML project following CRISP-DM, comparing 5 classifiers on the UCI Wisconsin dataset | scikit-learn · pandas |
-| 👕 [**Fashion-MNIST CNN**](https://github.com/omar-metwally1811/fashion-mnist-cnn-classifier) | Convolutional neural network for clothing images, 91% test accuracy | TensorFlow · Keras |
-| 💬 [**WhatsApp AI Bot**](https://github.com/omar-metwally1811/WhatsApp-bot) | WhatsApp Business connected to an AI agent, with conversation logging to Google Sheets | n8n · Groq · Llama 3 |
-| ✈️ [**Telegram AI Chatbot**](https://github.com/omar-metwally1811/telegram-chatbot) | Real-time AI conversations in Telegram | n8n · OpenRouter |
-| 🏬 [**Mall Management System**](https://github.com/omar-metwally1811/mall-management-oop) | Command-line app to manage stores, restaurants, cinemas and parking | Python · OOP |
+#### 🎬 [MoodFlix — Emotion-Aware Recommender](https://github.com/omar-metwally1811/MoodFlix)
+Understands how a user feels from free text and recommends matching movies and songs, with explanations  
+`RoBERTa` `BiLSTM` `RAG` `FAISS` `LoRA` `Qwen2.5` `Gradio`
+
+#### 📊 [DataPilot](https://github.com/omar-metwally1811/DataPilot-Project)
+Team project: upload a CSV and get an automatic data-quality check, AI explanations, chart suggestions and an exportable report ([live app](https://data-pilot-project.vercel.app/))  
+`Next.js` `TypeScript` `Gemini`
+
+#### 🦷 [Dental Vision AI](https://github.com/omar-metwally1811/dental-vision-ai)
+Analyses dental X-rays and detects caries, bone loss, periodontal disease and 12+ other pathologies  
+`YOLOv11` `FastAPI` `Streamlit` `PostgreSQL` `Docker`
+
+#### 🏢 [AI Meeting Room Analyzer](https://github.com/omar-metwally1811/AI-Meeting-Room-Analyzer)
+Scores a meeting room's comfort, accessibility, AV quality and ergonomics from photos, with PDF reports  
+`YOLOv8` `OpenCV` `Claude Vision`
+
+#### 🎗️ [Breast Cancer Classification](https://github.com/omar-metwally1811/breast-cancer-classification)
+End-to-end ML project following CRISP-DM, comparing 5 classifiers on the UCI Wisconsin dataset  
+`scikit-learn` `pandas`
+
+#### 👕 [Fashion-MNIST CNN](https://github.com/omar-metwally1811/fashion-mnist-cnn-classifier)
+Convolutional neural network for clothing images, 91% test accuracy  
+`TensorFlow` `Keras`
+
+#### 💬 [WhatsApp AI Bot](https://github.com/omar-metwally1811/WhatsApp-bot)
+WhatsApp Business connected to an AI agent, with conversation logging to Google Sheets  
+`n8n` `Groq` `Llama 3`
+
+#### ✈️ [Telegram AI Chatbot](https://github.com/omar-metwally1811/telegram-chatbot)
+Real-time AI conversations in Telegram  
+`n8n` `OpenRouter`
+
+#### 🏬 [Mall Management System](https://github.com/omar-metwally1811/mall-management-oop)
+Command-line app to manage stores, restaurants, cinemas and parking  
+`Python` `OOP`
 
 ## Tech stack
 
