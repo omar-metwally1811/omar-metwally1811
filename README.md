@@ -13,7 +13,8 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 - **LLM Engineering:** retrieval-augmented generation (RAG), vector search, LoRA fine-tuning and tool-using AI agents
 - **Computer Vision & Image Processing:** object detection, medical image analysis and image preprocessing with YOLO and OpenCV
 - **Machine Learning & Statistics:** statistical analysis, hypothesis testing, predictive modelling and model evaluation following CRISP-DM
-- **Data Visualization:** turning data into clear insights with Matplotlib, Seaborn and Plotly
+- **Big Data & Databases:** large-scale data processing with Apache Spark and Parquet; NoSQL and SQL databases with MongoDB and PostgreSQL
+- **Data Visualization & BI:** turning data into clear insights and interactive dashboards with Power BI, Tableau, Matplotlib, Seaborn and Plotly
 - **Deployment & Automation:** APIs and dashboards with FastAPI, Streamlit and Docker; AI workflow automation with n8n
 
 ## Featured projects
@@ -57,7 +58,15 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers"/>
 <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
 
-**Data Visualization**  
+**Big Data & Databases**  
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/>
+<img src="https://img.shields.io/badge/Apache_Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white" alt="Apache Parquet"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+
+**Data Visualization & BI**  
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
@@ -67,6 +76,5 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
