@@ -19,41 +19,17 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 
 ## Featured projects
 
-#### 🎬 [MoodFlix — Emotion-Aware Recommender](https://github.com/omar-metwally1811/MoodFlix)
-Understands how a user feels from free text and recommends matching movies and songs, with explanations  
-`RoBERTa` `BiLSTM` `RAG` `FAISS` `LoRA` `Qwen2.5` `Gradio`
-
-#### 📊 [DataPilot](https://github.com/omar-metwally1811/DataPilot-Project)
-Team project: upload a CSV and get an automatic data-quality check, AI explanations, chart suggestions and an exportable report ([live app](https://data-pilot-project.vercel.app/))  
-`Next.js` `TypeScript` `Gemini`
-
-#### 🦷 [Dental Vision AI](https://github.com/omar-metwally1811/dental-vision-ai)
-Analyses dental X-rays and detects caries, bone loss, periodontal disease and 12+ other pathologies  
-`YOLOv11` `FastAPI` `Streamlit` `PostgreSQL` `Docker`
-
-#### 🏢 [AI Meeting Room Analyzer](https://github.com/omar-metwally1811/AI-Meeting-Room-Analyzer)
-Scores a meeting room's comfort, accessibility, AV quality and ergonomics from photos, with PDF reports  
-`YOLOv8` `OpenCV` `Claude Vision`
-
-#### 🎗️ [Breast Cancer Classification](https://github.com/omar-metwally1811/breast-cancer-classification)
-End-to-end ML project following CRISP-DM, comparing 5 classifiers on the UCI Wisconsin dataset  
-`scikit-learn` `pandas`
-
-#### 👕 [Fashion-MNIST CNN](https://github.com/omar-metwally1811/fashion-mnist-cnn-classifier)
-Convolutional neural network for clothing images, 91% test accuracy  
-`TensorFlow` `Keras`
-
-#### 💬 [WhatsApp AI Bot](https://github.com/omar-metwally1811/WhatsApp-bot)
-WhatsApp Business connected to an AI agent, with conversation logging to Google Sheets  
-`n8n` `Groq` `Llama 3`
-
-#### ✈️ [Telegram AI Chatbot](https://github.com/omar-metwally1811/telegram-chatbot)
-Real-time AI conversations in Telegram  
-`n8n` `OpenRouter`
-
-#### 🏬 [Mall Management System](https://github.com/omar-metwally1811/mall-management-oop)
-Command-line app to manage stores, restaurants, cinemas and parking  
-`Python` `OOP`
+| Project | What it does |
+|:--|:--|
+| 🎬 [**MoodFlix**](https://github.com/omar-metwally1811/MoodFlix) | Emotion-aware movie & music recommender with a fine-tuned transformer, RAG and an LLM agent<br>`RoBERTa` `RAG` `FAISS` `LoRA` |
+| 📊 [**DataPilot**](https://github.com/omar-metwally1811/DataPilot-Project) | Team project: AI data-analysis studio that turns a CSV into a report · [live app](https://data-pilot-project.vercel.app/)<br>`Next.js` `TypeScript` `Gemini` |
+| 🦷 [**Dental Vision AI**](https://github.com/omar-metwally1811/dental-vision-ai) | Detects caries, bone loss and 12+ dental pathologies in X-rays<br>`YOLOv11` `FastAPI` `Docker` |
+| 🏢 [**Meeting Room Analyzer**](https://github.com/omar-metwally1811/AI-Meeting-Room-Analyzer) | Scores a meeting room's comfort, accessibility and AV quality from a photo<br>`YOLOv8` `OpenCV` `Claude` |
+| 🎗️ [**Breast Cancer Classification**](https://github.com/omar-metwally1811/breast-cancer-classification) | Compares 5 ML classifiers on the UCI Wisconsin dataset (CRISP-DM)<br>`scikit-learn` `pandas` |
+| 👕 [**Fashion-MNIST CNN**](https://github.com/omar-metwally1811/fashion-mnist-cnn-classifier) | CNN image classifier with 91% test accuracy<br>`TensorFlow` `Keras` |
+| 💬 [**WhatsApp AI Bot**](https://github.com/omar-metwally1811/WhatsApp-bot) | WhatsApp AI agent with conversation logging<br>`n8n` `Llama 3` |
+| ✈️ [**Telegram AI Chatbot**](https://github.com/omar-metwally1811/telegram-chatbot) | Real-time AI conversations in Telegram<br>`n8n` `OpenRouter` |
+| 🏬 [**Mall Management**](https://github.com/omar-metwally1811/mall-management-oop) | Command-line app to manage mall stores and services<br>`Python` `OOP` |
 
 ## Tech stack
 
