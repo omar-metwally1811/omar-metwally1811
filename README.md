@@ -12,7 +12,7 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 - **Natural Language Processing:** transformer fine-tuning, text and emotion classification
 - **LLM Engineering:** retrieval-augmented generation (RAG), vector search, LoRA fine-tuning and tool-using AI agents
 - **Computer Vision & Image Processing:** object detection, medical image analysis and image preprocessing with YOLO and OpenCV
-- **Machine Learning & Statistics:** statistical analysis, hypothesis testing, predictive modelling and model evaluation following CRISP-DM
+- **Machine Learning & Statistics:** statistical analysis, hypothesis and A/B testing, time-series forecasting, predictive modelling and model evaluation following CRISP-DM
 - **Big Data & Databases:** large-scale data processing with Apache Spark and Parquet; NoSQL and SQL databases with MongoDB and PostgreSQL
 - **Data Visualization & BI:** turning data into clear insights and interactive dashboards with Power BI, Tableau, Matplotlib, Seaborn and Plotly
 - **Deployment & Automation:** APIs and dashboards with FastAPI, Streamlit and Docker; AI workflow automation with n8n
@@ -24,6 +24,12 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 | 🎬 [**MoodFlix**](https://github.com/omar-metwally1811/MoodFlix) | Emotion-aware movie & music recommender with a fine-tuned transformer, RAG and an LLM agent<br>`RoBERTa` `RAG` `FAISS` `LoRA` |
 | 📊 [**DataPilot**](https://github.com/omar-metwally1811/DataPilot-Project) | Team project: AI data-analysis studio that turns a CSV into a report · [live app](https://data-pilot-project.vercel.app/)<br>`Next.js` `TypeScript` `Gemini` |
 | 🦷 [**Dental Vision AI**](https://github.com/omar-metwally1811/dental-vision-ai) | Detects caries, bone loss and 12+ dental pathologies in X-rays<br>`YOLOv11` `FastAPI` `Docker` |
+| 🇪🇬 [**Arabic Sentiment Analyzer**](https://github.com/omar-metwally1811/arabic-sentiment-analyzer) | Egyptian-dialect sentiment: fine-tuned MARBERTv2 beats a TF-IDF baseline by 11 pts macro-F1<br>`MARBERT` `PyTorch` `Gradio` |
+| 🚕 [**NYC Taxi Spark Pipeline**](https://github.com/omar-metwally1811/nyc-taxi-spark-pipeline) | Bronze → silver → gold pipeline over 38M taxi trips with data-quality rules and an MLlib fare model<br>`PySpark` `Parquet` `MLlib` |
+| 🛍️ [**Retail BI Dashboard**](https://github.com/omar-metwally1811/retail-bi-dashboard) | Star-schema model and interactive sales dashboard: KPIs, RFM segments, cohort retention · [live dashboard](https://omar-metwally1811.github.io/retail-bi-dashboard/)<br>`pandas` `Parquet` `Plotly` |
+| 📉 [**Churn Prediction API**](https://github.com/omar-metwally1811/churn-prediction-api) | Churn model with a profit-based threshold, served by a REST API that stores predictions in MongoDB<br>`scikit-learn` `FastAPI` `MongoDB` |
+| ⚡ [**Energy Demand Forecasting**](https://github.com/omar-metwally1811/energy-demand-forecasting) | Day-ahead electricity forecasting for Germany: LSTM vs. Transformer vs. gradient boosting, stress-tested on COVID-19<br>`PyTorch` `Time series` `LSTM` |
+| 🧪 [**A/B Testing Analysis**](https://github.com/omar-metwally1811/ab-testing-analysis) | Mobile-game experiment on 90k players: frequentist, Bayesian and bootstrap tests, SRM check, power analysis<br>`SciPy` `statsmodels` `Statistics` |
 | 🏢 [**Meeting Room Analyzer**](https://github.com/omar-metwally1811/AI-Meeting-Room-Analyzer) | Scores a meeting room's comfort, accessibility and AV quality from a photo<br>`YOLOv8` `OpenCV` `Claude` |
 | 🎗️ [**Breast Cancer Classification**](https://github.com/omar-metwally1811/breast-cancer-classification) | Compares 5 ML classifiers on the UCI Wisconsin dataset (CRISP-DM)<br>`scikit-learn` `pandas` |
 | 👕 [**Fashion-MNIST CNN**](https://github.com/omar-metwally1811/fashion-mnist-cnn-classifier) | CNN image classifier with 91% test accuracy<br>`TensorFlow` `Keras` |
@@ -46,6 +52,7 @@ Data Scientist and AI Engineer at the College of Artificial Intelligence, AASTMT
 
 **Machine Learning & Statistics**  
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
